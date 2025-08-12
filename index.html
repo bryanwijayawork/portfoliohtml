@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,300&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+  <link rel="stylesheet" type="text/css" href="css/styles.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <title>Portfolio</title>
+</head>
+
+<body>
+    <header>
+        <div id="header">
+          <div class="container">
+            <nav>
+              <img src="images//logo-02.png" class="logo">
+              <ul id="sidemenu">
+                <li><a href="#header">About Me</a></li>
+                <li><a href="#about">Expertise</a></li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Projects
+                  </a>
+                  <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#portfolio">UI/UX</a></li>
+                  <li><a class="dropdown-item" href="#graphic-design">Graphic Design</a></li>
+                  <li><a class="dropdown-item" href="#branding">Branding</a></li>
+                  </ul>
+                </li>
+                <li><a href="#contact">Contacts</a></li>
+                <i class="fas fa-solid fa-xmark" onclick="closemenu()"></i>
+              </ul>
+              <i class="fas fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text" data-aos="fade-right">
+              <p>UI / UX DESIGNER</p>
+              <h1>Howdy ! My name is<br><span>Bryan</span></h1>
+            </div>
+          </div>
+        </div>
+    </header>
+    <section class="about">
+      <div id="about">
+        <div class="container">
+          <div class="row">
+            <div class="about-col-1"data-aos="fade-right">
+              <h1 class="sub-title">About Me</h1>
+              <p>A junior level UX designer with 2.5 years of experience. A well experienced
+                graphic designer with top-level skills in Photoshop, Adobe Illustrator, Figma
+                and Adobe premiere. In 2 years, I have finished over 14 projects from clients
+                with 95% of it having positive feedback.</p>
+                <br>
+              <p>I have worked with UX and graphic designers that improved user experience
+                to develop a new platform that brought in a 75% increase in annual revenue.</p>
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('expertise')">Expertise</p>
+              <p class="tab-links" onclick="opentab('experience')">Experience</p>
+              <p class="tab-links"onclick="opentab('education')">Education</p>
+            </div>
+            <div class="tab-contents active-tab" id="expertise">
+              <ul>
+                <li><span><i class="fas fa-solid fa-brain"></i>01 | User Experience Design</span><br>User Research
+                  <br>Design Thinking
+                  <br>Data Analysis
+                  <br>Wireframe and Prototype</li>
+                <li><span><i class="fas fa-solid fa-pen"></i>02 | User Interface Design</span><br>Design System
+                  <br>Interaction Design
+                  <br>Responsive Design
+                  <br>Web Design
+                  <br>App Design</li>
+                <li><span><i class="fas fa-solid fa-pen-nib"></i>03 | Graphic Design</span><br>Poster Design
+                  <br>Social Media Marketing
+                  <br>Branding
+                  <br>Typography</li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li><span>January - May 2020 Graphic Designer</span><br>Hello Monday Morning Digital Agency<br>
+                  As an intern in a startup company, I had a 
+                  variety of tasks not only graphic designing. I 
+                  did monthly content plans for our clients, 
+                  edit videos and photos.</li>
+                <li><span>August - September 2020 Freelance Graphic Designer</span><br>Choipan Amah Lie<br>
+                  My responsibility was to design the 
+                  packaging of their product and design 
+                  for their social media.</li>
+                <li><span>September - April 2022 Graphic Designer</span><br>Mamee Noodles & More<br>
+                  In this entire period of time, I had freelanced 
+                  in many different companies, organizations, 
+                  communities, cafes and even restaurants 
+                  designing merch, posters, and ig posts.</li>
+                <li><span>May - Now Freelance Graphic Designer</span><br>Branding, Social Media Marketing, Video Editing<br>
+                  Throughout this period, I've freelanced for various companies, organizations, cafes, and restaurants, designing compelling merch, posters, and Instagram posts, contributing to their unique visual identities.</li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="education">
+              <ul>
+                <li><span>2009 - 2012</span><br>Garfield Elementary School USA</li>
+                <li><span>2013 - 2014</span><br>Ramona Elementary School USA</li>
+                <li><span>2014 - 2018</span><br>Bunda Mulia International School</li>
+                <li><span>2013 - 2014</span><br>Ramona Elementary School USA</li>
+                <li><span>2019 - 2021</span><br>SMK Santa Maria - Multimedia</li>
+                <li><span>2021 - Now</span><br>BINUS University Jakarta - DKV New Media</li>
+              </ul>
+            </div>
+            </div>
+            <div class="about-col-2"data-aos="fade-left">
+              <img src="/images/user2.jpg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="portfolio">
+      <div id="portfolio">
+        <div class="portfolio">
+          <div class="container">
+            <h1 class="sub-title"data-aos="fade-right">UI/UX</h1>
+            <div class="work-list">
+              <div class="work"data-aos="fade-up"
+              data-aos-anchor-placement="top-bottom">
+                <img src="/images/work-2.png">
+                <div class="layer">
+                  <h3>Undertale</h3>
+                  <p>I revamped the outdated website design for the Indie RPG game Undertale, bringing it up to modern standards.</p>
+                  <a href="https://www.behance.net/bryanwijaya2"><i class="fa-solid fa-eye"></i></a>
+                </div>
+              </div>
+              <div class="work"data-aos="fade-up"
+              data-aos-anchor-placement="top-bottom">
+                <img src="/images/work-3.png">
+                <div class="layer">
+                  <h3>NFT Marketplace</h3>
+                  <p>I created Epicenter, a marketplace catering to NFT and crypto enthusiasts, facilitating raffles, bidding, and trading of digital collectibles.</p>
+                  <a href="https://www.behance.net/bryanwijaya2"><i class="fa-solid fa-eye"></i></a>
+                </div>
+              </div>
+              <div class="work"data-aos="fade-up"
+              data-aos-anchor-placement="top-bottom">
+                <img src="/images/work-5.png">
+                <div class="layer">
+                  <h3>WWF Redesign</h3>
+                  <p>Embarking on a captivating school project, I undertook a study to reimagine the WWF website, infusing it with a typographic twist to enhance its visual appeal.</p>
+                  <a href="https://www.behance.net/bryanwijaya2"><i class="fa-solid fa-eye"></i></a>
+                </div>
+              </div>
+            </div>
+            <a href="https://www.behance.net/bryanwijaya2" class="btn">See More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="graphic-design">
+      <div id="graphic-design">
+        <div class="graphic">
+          <h1 class="sub-title"data-aos="fade-up"
+          data-aos-anchor-placement="bottom-bottom">Graphic Design</h1>
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Something Cool">
+          </div>
+          <div class="images"data-aos="fade-up">
+            <div class="image-box" data-name="poster">
+                <img src="images/img-1.png" alt="">
+                <h6>Poster : Illustration</h6>
+            </div>
+            <div class="image-box" data-name="packaging">
+              <img src="images/img-2-5.png" alt="">
+                <h6>Packaging : Fashion</h6>
+            </div>
+            <div class="image-box" data-name="poster">
+              <img src="images/img-3.jpg" alt="">
+                <h6>Poster : Illustration</h6>
+            </div>
+            <div class="image-box" data-name="poster">
+              <img src="images/img-4.png" alt="">
+                <h6>Poster : Photo Manipulation</h6>
+            </div>
+            <div class="image-box" data-name="poster">
+              <img src="/images/img-5.jpg" alt="">
+                <h6>Poster : Risography</h6>
+            </div>
+            <div class="image-box" data-name="3d">
+              <img src="images/img-12.png"alt="">
+                <h6>3D : Modelling</h6>
+            </div>
+            <div class="image-box" data-name="packaging">
+              <img src="images/img-8-5.png" alt="">
+                <h6>Packaging : Illustration / Mural</h6>
+            </div>
+            <div class="image-box" data-name="social media">
+              <img src="images/img-9.png" alt="">
+                <h6>Social Media : IG Feed Mamee</h6>
+            </div>
+            <div class="image-box" data-name="social media">
+              <img src="images/img-10.png" alt="">
+                <h6>Social Media : IG Feed Mamee</h6>
+            </div>
+            <div class="image-box" data-name="social media">
+              <img src="images/img-7.png" alt="">
+                <h6>Social Media : FOGO Brazillian BBQ</h6>
+            </div>
+        </div>
+        </div>
+      </div>
+    </section>
+    <section class="branding">
+      <div id="branding">
+        <h1 class="sub-title"data-aos="fade-up"> Branding </h1>
+        <div class="card-list"data-aos="fade-up">
+          <a href="https://www.behance.net/bryanwijaya2" class="card-item">
+              <img src="/images/branding-1.png" alt="Card Image">
+              <span class="developer">ANN</span>
+              <h3>PT. Amerta Niscala Nawasena</h3>
+              <div class="arrow">
+                  <i class="fas fa-arrow-right card-icon"></i>
+              </div>
+          </a>
+          <a href="https://www.behance.net/bryanwijaya2" class="card-item">
+              <img src="/images/branding-2.png" alt="Card Image">
+              <span class="designer">RAM</span>
+              <h3>PT. Regista Agora Mulya </h3>
+              <div class="arrow">
+                  <i class="fas fa-arrow-right card-icon"></i>
+              </div>
+          </a>
+          <a href="https://www.behance.net/bryanwijaya2" class="card-item">
+              <img src="images/branding-3.png" alt="Card Image">
+              <span class="editor">HUMA</span>
+              <h3>Perkumpulan HuMa Indonesia</h3>
+              <div class="arrow">
+                  <i class="fas fa-arrow-right card-icon"></i>
+              </div>
+          </a>
+      </div>
+    </div>
+    </section>
+    <section class="contact">
+      <div id="contact">
+        <div class="container">
+          <div class="row">
+            <div class="contact-left"data-aos="fade-right">
+              <h1 class="sub-title">Let's Connect !</h1>
+              <p><i class="fa-regular fa-envelope"></i>bryanjkt.info@gmail.com</p>
+              <p><i class="fa-solid fa-phone"></i></i> (+62) 82113955557</p>
+              <div class="social-icons">
+                <a href="https://www.instagram.com/bry.epub/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/bryan-wijaya-a25b601b8/"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.behance.net/bryanwijaya2"><i class="fa-brands fa-behance"></i></a>
+              </div>
+              <a href="/images/Portfolio More Designs.pdf" download class="btn btn2">Download Portfolio</a>
+            </div>
+            <div class="contact-right"data-aos="fade-left">
+              <form name="submit-to-google-sheet">
+                <input type="text" name="Name" placeholder ="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn btn2">Submit</button>
+              </form>
+              <span id="msg"></span>
+            </div>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>Copyright © Bryan Wijaya.</p>
+        </div>
+      </div>
+    </section>
+    <!--JSCRIPT-->
+<script>
+  var tablinks = document.getElementsByClassName("tab-links");
+  var tabcontents = document.getElementsByClassName("tab-contents");
+
+  function opentab(tabname){
+    for(tablink of tablinks){
+      tablink.classList.remove("active-link");
+    }
+    for(tabcontent of tabcontents){
+      tabcontent.classList.remove("active-tab");
+    }
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+  }
+
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+<script>
+  var sidemenu = document.getElementById("sidemenu");
+
+  function openmenu(){
+    sidemenu.style.right = "0";
+  }
+  function closemenu(){
+    sidemenu.style.right = "-200px";
+  }
+</script>
+<script src="/js/script.js"></script>
+<script src="https://kit.fontawesome.com/24910805d1.js" crossorigin="anonymous"></script>
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbwz4_Zc9xRUFz0OMgxRWqmYGu2SFCfB_ZZcn10zmX_rnUoLb1G4jh_YSJ6aUMxYRBYM/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg=document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = " Message sent successfully ! "
+        setTimeout(function(){
+          msg.innerHTML = ""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+</html>
